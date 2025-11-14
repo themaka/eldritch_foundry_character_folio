@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Eldritch Foundry Character Manager",
+  "version": "1.0",
+  "description": "Enhances browsing of saved characters in Eldritch Foundry with local storage, notes, and filtering.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://creator.eldritch-foundry.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Eldritch Foundry Characters"
+  }
+}

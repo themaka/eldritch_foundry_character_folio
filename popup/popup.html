@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eldritch Foundry Characters</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Characters</h1>
+    <div id="user-selector">
+      <label for="user-select">User:</label>
+      <select id="user-select">
+        <option value="">All Users</option>
+      </select>
+    </div>
+    <div id="controls">
+      <input type="text" id="search" placeholder="Search characters...">
+      <select id="sort">
+        <option value="name">Name</option>
+        <option value="date">Date Added</option>
+        <option value="page">Page Number</option>
+      </select>
+      <button id="refresh">Refresh</button>
+      <button id="capture">Capture Now</button>
+      <button id="fullview">Open in New Tab</button>
+      <button id="clear">Clear Data</button>
+      <button id="export">Export</button>
+    </div>
+    <div id="character-list"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
